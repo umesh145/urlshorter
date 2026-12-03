@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f5">
+    <meta name="description" content="Turn long links into short, shareable URLs with Snip.">
+    <title>Snip — make links little</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Snip home">
+        <span class="brand-mark" aria-hidden="true">s</span>
+        <span>snip<span class="brand-period">.</span></span>
+      </a>
+      <span class="topbar-note"><span class="status-dot"></span> Your links, made little</span>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="eyebrow"><span class="eyebrow-line"></span> LESS LINK. MORE SHARE.</div>
+        <h1 id="hero-title">Make your links<br>feel <span class="highlight">a little lighter.</span></h1>
+        <p class="hero-copy">Long URLs have a way of taking over. Give yours a tidy little makeover, then share it anywhere.</p>
+
+        <section class="shortener-card" aria-label="Shorten a URL">
+          <div class="card-heading">
+            <div class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M10 13.5a4 4 0 0 0 5.66 0l3-3A4 4 0 0 0 13 4.84l-1.72 1.72M14 10.5a4 4 0 0 0-5.66 0l-3 3A4 4 0 0 0 11 19.16l1.72-1.72" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <h2>Shorten a link</h2>
+              <p>Paste your long URL below to get started.</p>
+            </div>
+          </div>
+          <form id="shorten-form">
+            <label for="url-input">YOUR LONG URL</label>
+            <div class="input-row">
+              <div class="url-field">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M10 13.5a4 4 0 0 0 5.66 0l3-3A4 4 0 0 0 13 4.84l-1.72 1.72M14 10.5a4 4 0 0 0-5.66 0l-3 3A4 4 0 0 0 11 19.16l1.72-1.72" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <input id="url-input" name="url" type="url" placeholder="https://example.com/a/very/long/link" autocomplete="url" required>
+              </div>
+              <button id="submit-button" type="submit">
+                <span>Make it short</span>
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.17 10h11.66m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="result" id="result" hidden>
+            <div class="result-label"><span class="result-check">✓</span> YOUR SHORT LINK IS READY</div>
+            <div class="result-row">
+              <a id="short-url" href="#" target="_blank" rel="noopener noreferrer"></a>
+              <button id="copy-button" class="copy-button" type="button" aria-label="Copy short link">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="7" y="7" width="9" height="10" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M12.5 7V4.5A1.5 1.5 0 0 0 11 3H5.5A1.5 1.5 0 0 0 4 4.5v8A1.5 1.5 0 0 0 5.5 14H7" stroke="currentColor" stroke-width="1.5"/></svg>
+                <span>Copy</span>
+              </button>
+            </div>
+            <p class="destination-note" id="destination-note"></p>
+          </div>
+
+          <div class="card-foot">
+            <span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1.7 2.8 3.8v3.7c0 3.1 2.2 5.7 5.2 6.8 3-1.1 5.2-3.7 5.2-6.8V3.8L8 1.7Z" stroke="currentColor" stroke-width="1.2"/><path d="m5.9 7.8 1.4 1.4 2.9-3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Simple, dependable links</span>
+            <span>Free to use <span class="tiny-heart">✳</span></span>
+          </div>
+        </section>
+
+        <div class="trust-row">
+          <div class="trust-item"><span class="trust-icon mint">↗</span><span><strong>One click away</strong><small>Share it everywhere</small></span></div>
+          <span class="trust-divider"></span>
+          <div class="trust-item"><span class="trust-icon peach">⌁</span><span><strong>Easy to remember</strong><small>Short, neat, and yours</small></span></div>
+          <span class="trust-divider"></span>
+          <div class="trust-item"><span class="trust-icon lilac">↻</span><span><strong>Always takes you there</strong><small>Redirects in a snap</small></span></div>
+        </div>
+      </section>
+    </main>
+
+    <footer><span>© 2026 Snip</span><span>Small links. Big possibilities.</span></footer>
+  </body>
+</html>
